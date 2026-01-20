@@ -1,0 +1,72 @@
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+
+/*Section 4 css start*/
+@include breakpoint('phone-sm') {
+/*Google Review Main Parent Cpntainer*/
+ .section-4-container {
+  position: relative;
+  grid-column: 1 / -1;
+  grid-row: 6 / 7;
+  display: flex;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  height: min-content;
+  width: 100%;
+  padding: 5rem 0;
+  background-color: c.$color-theme-grey-dk;
+  border: solid 1.4px c.$color-theme-gold;
+  outline: 0.5px solid c.$color-theme-gold;
+  outline-offset: -6px;
+  overflow: auto;
+
+  /*Google Revieew's Header "What Our Customers Say*/
+  .eWlnOb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: min-content;
+    width: 100%;
+    color: c.$color-theme-gold;
+    font-family: f.$font-primary;
+    font-size: f.$font-size-large *2.07;
+   }
+/*Actual Google Reviews Widget Placed Inside Parent Container*/
+    .review-container {
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+      margin-left: 1.5rem;
+      margin-right: 1.5rem;
+
+      .google-reviews {
+        .es-main-container,
+        .swiper-slide.es-ai-summary-list-item-text,
+        .es-review-content {
+          font-family: f.$font-primary;
+          color: c.$color-black;
+          font-weight: 500;
+        }
+
+        /*Collapsed Customer Review*/
+        .es-review-content-text {
+          font-family: f.$font-primary;
+          font-weight: 600;
+          color: c.$color-black;
+        }
+
+        /* POPUP deep nested last child */
+        .es-main-container .es-review-content .es-review-content-text:last-child {
+          font-family: f.$font-primary;
+          font-weight: 600 !important; // Adjust the weight as needed
+          color: c.$color-black !important;
+        }
+      }
+    }
+  }
+}
+
+/*Still can't style the last child inside the review container*/

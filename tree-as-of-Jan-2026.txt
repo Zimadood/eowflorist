@@ -1,0 +1,359 @@
+Folder PATH listing
+Volume serial number is 3856-5AC3
+C:.
+¦   .gitignore
+¦   copilot_quiz.txt
+¦   gulpfile.mjs
+¦   package-lock.json
+¦   package.json
+¦   progress.txt
+¦   tree-as-of-Jan-2026.txt
+¦   
++---dist
+¦   ¦   dist_structure.txt
+¦   ¦   index.html
+¦   ¦   
+¦   +---css
+¦   ¦   ¦   main.css
+¦   ¦   ¦   main.css.map
+¦   ¦   ¦   main.min.css
+¦   ¦   ¦   
+¦   ¦   +---fontDisplay
+¦   ¦   ¦       font.woff
+¦   ¦   ¦       font.woff2
+¦   ¦   ¦       
+¦   ¦   +---fontHeadline
+¦   ¦   ¦       font.woff
+¦   ¦   ¦       font.woff2
+¦   ¦   ¦       
+¦   ¦   +---fontScript
+¦   ¦           font.woff
+¦   ¦           font.woff2
+¦   ¦           
+¦   +---img
+¦   ¦   +---background
+¦   ¦   ¦       1-occasions-sect-3.jpg
+¦   ¦   ¦       2-bride-groom-section-3.jpg
+¦   ¦   ¦       2a-bride-section-3.jpg
+¦   ¦   ¦       4-events-section-3.jpg
+¦   ¦   ¦       5-sympathy-section-3.jpg
+¦   ¦   ¦       6-basket-arrangement-lt-section-3.jpg
+¦   ¦   ¦       6a-basket-arrangement-dk-section-3.jpg
+¦   ¦   ¦       slide-1lg.jpg
+¦   ¦   ¦       slide-2alg.jpg
+¦   ¦   ¦       slide-2lg.jpg
+¦   ¦   ¦       slide-3lg.jpg
+¦   ¦   ¦       slide-4lg.jpg
+¦   ¦   ¦       slide-5lg.jpg
+¦   ¦   ¦       
+¦   ¦   +---gallery
+¦   ¦   ¦   +---arrangements
+¦   ¦   ¦   ¦   +---1920x1200
+¦   ¦   ¦   ¦   ¦       1-large.jpg
+¦   ¦   ¦   ¦   ¦       2-large.jpg
+¦   ¦   ¦   ¦   ¦       3-large.jpg
+¦   ¦   ¦   ¦   ¦       4-large.jpg
+¦   ¦   ¦   ¦   ¦       5-large.jpg
+¦   ¦   ¦   ¦   ¦       6-large.jpg
+¦   ¦   ¦   ¦   ¦       7-large.jpg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---480x300
+¦   ¦   ¦   ¦           1-thumb.jpg
+¦   ¦   ¦   ¦           2-thumb.jpg
+¦   ¦   ¦   ¦           3-thumb.jpg
+¦   ¦   ¦   ¦           4-thumb.jpg
+¦   ¦   ¦   ¦           5-thumb.jpg
+¦   ¦   ¦   ¦           6-thumb.jpg
+¦   ¦   ¦   ¦           7-thumb.jpg
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---bouquets
+¦   ¦   ¦   ¦   +---1920x1200
+¦   ¦   ¦   ¦   ¦       1-large.jpg
+¦   ¦   ¦   ¦   ¦       2-large.jpg
+¦   ¦   ¦   ¦   ¦       3-large.jpg
+¦   ¦   ¦   ¦   ¦       4-large.jpg
+¦   ¦   ¦   ¦   ¦       5-large.jpg
+¦   ¦   ¦   ¦   ¦       6-large.jpg
+¦   ¦   ¦   ¦   ¦       7-large.jpg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---480x300
+¦   ¦   ¦   ¦           1-thumb.jpg
+¦   ¦   ¦   ¦           2-thumb.jpg
+¦   ¦   ¦   ¦           3-thumb.jpg
+¦   ¦   ¦   ¦           4-thumb.jpg
+¦   ¦   ¦   ¦           5-thumb.jpg
+¦   ¦   ¦   ¦           6-thumb.jpg
+¦   ¦   ¦   ¦           7-thumb.jpg
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---sympathy
+¦   ¦   ¦   ¦   +---1920x1200
+¦   ¦   ¦   ¦   ¦       1-large.jpg
+¦   ¦   ¦   ¦   ¦       2-large.jpg
+¦   ¦   ¦   ¦   ¦       3-large.jpg
+¦   ¦   ¦   ¦   ¦       4-large.jpg
+¦   ¦   ¦   ¦   ¦       5-large.jpg
+¦   ¦   ¦   ¦   ¦       6-large.jpg
+¦   ¦   ¦   ¦   ¦       7-large.jpg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---480x300
+¦   ¦   ¦   ¦           1-thumb.jpg
+¦   ¦   ¦   ¦           2-thumb.jpg
+¦   ¦   ¦   ¦           3-thumb.jpg
+¦   ¦   ¦   ¦           4-thumb.jpg
+¦   ¦   ¦   ¦           5-thumb.jpg
+¦   ¦   ¦   ¦           6-thumb.jpg
+¦   ¦   ¦   ¦           7-thumb.jpg
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---weddings
+¦   ¦   ¦       +---1920x1200
+¦   ¦   ¦       ¦       1-large.jpg
+¦   ¦   ¦       ¦       2-large.jpg
+¦   ¦   ¦       ¦       3-large.jpg
+¦   ¦   ¦       ¦       4-large.jpg
+¦   ¦   ¦       ¦       5-large.jpg
+¦   ¦   ¦       ¦       6-large.jpg
+¦   ¦   ¦       ¦       7-large.jpg
+¦   ¦   ¦       ¦       
+¦   ¦   ¦       +---480x300
+¦   ¦   ¦               1-thumb.jpg
+¦   ¦   ¦               2-thumb.jpg
+¦   ¦   ¦               3-thumb.jpg
+¦   ¦   ¦               4-thumb.jpg
+¦   ¦   ¦               5-thumb.jpg
+¦   ¦   ¦               6-thumb.jpg
+¦   ¦   ¦               7-thumb.jpg
+¦   ¦   ¦               
+¦   ¦   +---icons
+¦   ¦   ¦       1-icon-bouquet-steel.svg
+¦   ¦   ¦       1a-icon-bouquet-white.svg
+¦   ¦   ¦       1b-icon-bouquet-gold.svg
+¦   ¦   ¦       2-icon-bride-groom-carried-steel.svg
+¦   ¦   ¦       2a-icon-bride-groom-carried-white.svg
+¦   ¦   ¦       2b-icon-bride-groom-back-2-back-gold.svg
+¦   ¦   ¦       2c-icon-bride-groom-back-to-back-steel.svg
+¦   ¦   ¦       2d-icon-bride-groom-face-to-face-gold.svg
+¦   ¦   ¦       2e-icon-bride-groom-face-to-face-steel.svg
+¦   ¦   ¦       2f-icon-bride-groom-back-to-back-white.svg
+¦   ¦   ¦       2g-icon-bride-groom-face-to-face-white.svg
+¦   ¦   ¦       3-icon-wine-glasses-steel.svg
+¦   ¦   ¦       3a-icon-wine-glasses-white.svg
+¦   ¦   ¦       3b-icon-wine-glasses-gold.svg
+¦   ¦   ¦       4-icon-dove-steel.svg
+¦   ¦   ¦       4a-icon-dove-white.svg
+¦   ¦   ¦       4b-icon-dove-gold.svg
+¦   ¦   ¦       5a-icon-scissors.svg
+¦   ¦   ¦       chevron-left.svg
+¦   ¦   ¦       chevron-right.svg
+¦   ¦   ¦       florist-Working.svg
+¦   ¦   ¦       florist_standing.svg
+¦   ¦   ¦       hand_holding_mobile_phone.svg
+¦   ¦   ¦       pink_pickup_truck.svg
+¦   ¦   ¦       white-email-icon.svg
+¦   ¦   ¦       white-phone-icon.svg
+¦   ¦   ¦       
+¦   ¦   +---logos
+¦   ¦           aqua-dk-logo.svg
+¦   ¦           aqua-lt-logo.svg
+¦   ¦           aqua-md-logo.svg
+¦   ¦           auqu-origin-logo.svg
+¦   ¦           black-logo.svg
+¦   ¦           blush-pink-logo.svg
+¦   ¦           lime-cream-logo.svg
+¦   ¦           logo-gold.svg
+¦   ¦           logo-navy.svg
+¦   ¦           logo-white.svg
+¦   ¦           mustard-logo.svg
+¦   ¦           papaya-logo.svg
+¦   ¦           white-logo.svg
+¦   ¦           
+¦   +---js
+¦           project.min.js
+¦           
++---src
+    ¦   index.html
+    ¦   tree.txt
+    ¦   
+    +---img
+    ¦   +---background
+    ¦   ¦       slide-1lg.jpg
+    ¦   ¦       slide-2alg.jpg
+    ¦   ¦       slide-2lg.jpg
+    ¦   ¦       slide-3lg.jpg
+    ¦   ¦       slide-4lg.jpg
+    ¦   ¦       slide-5lg.jpg
+    ¦   ¦       
+    ¦   +---gallery
+    ¦   ¦   +---arrangements
+    ¦   ¦   ¦   +---1920x1200
+    ¦   ¦   ¦   ¦       1-large.jpg
+    ¦   ¦   ¦   ¦       2-large.jpg
+    ¦   ¦   ¦   ¦       3-large.jpg
+    ¦   ¦   ¦   ¦       4-large.jpg
+    ¦   ¦   ¦   ¦       5-large.jpg
+    ¦   ¦   ¦   ¦       6-large.jpg
+    ¦   ¦   ¦   ¦       7-large.jpg
+    ¦   ¦   ¦   ¦       
+    ¦   ¦   ¦   +---480x300
+    ¦   ¦   ¦           1-thumb.jpg
+    ¦   ¦   ¦           2-thumb.jpg
+    ¦   ¦   ¦           3-thumb.jpg
+    ¦   ¦   ¦           4-thumb.jpg
+    ¦   ¦   ¦           5-thumb.jpg
+    ¦   ¦   ¦           6-thumb.jpg
+    ¦   ¦   ¦           7-thumb.jpg
+    ¦   ¦   ¦           
+    ¦   ¦   +---bouquets
+    ¦   ¦   ¦   +---1920x1200
+    ¦   ¦   ¦   ¦       1-large.jpg
+    ¦   ¦   ¦   ¦       2-large.jpg
+    ¦   ¦   ¦   ¦       3-large.jpg
+    ¦   ¦   ¦   ¦       4-large.jpg
+    ¦   ¦   ¦   ¦       5-large.jpg
+    ¦   ¦   ¦   ¦       6-large.jpg
+    ¦   ¦   ¦   ¦       7-large.jpg
+    ¦   ¦   ¦   ¦       
+    ¦   ¦   ¦   +---480x300
+    ¦   ¦   ¦           1-thumb.jpg
+    ¦   ¦   ¦           2-thumb.jpg
+    ¦   ¦   ¦           3-thumb.jpg
+    ¦   ¦   ¦           4-thumb.jpg
+    ¦   ¦   ¦           5-thumb.jpg
+    ¦   ¦   ¦           6-thumb.jpg
+    ¦   ¦   ¦           7-thumb.jpg
+    ¦   ¦   ¦           
+    ¦   ¦   +---sympathy
+    ¦   ¦   ¦   +---1920x1200
+    ¦   ¦   ¦   ¦       1-large.jpg
+    ¦   ¦   ¦   ¦       2-large.jpg
+    ¦   ¦   ¦   ¦       3-large.jpg
+    ¦   ¦   ¦   ¦       4-large.jpg
+    ¦   ¦   ¦   ¦       5-large.jpg
+    ¦   ¦   ¦   ¦       6-large.jpg
+    ¦   ¦   ¦   ¦       7-large.jpg
+    ¦   ¦   ¦   ¦       
+    ¦   ¦   ¦   +---480x300
+    ¦   ¦   ¦           1-thumb.jpg
+    ¦   ¦   ¦           2-thumb.jpg
+    ¦   ¦   ¦           3-thumb.jpg
+    ¦   ¦   ¦           4-thumb.jpg
+    ¦   ¦   ¦           5-thumb.jpg
+    ¦   ¦   ¦           6-thumb.jpg
+    ¦   ¦   ¦           7-thumb.jpg
+    ¦   ¦   ¦           
+    ¦   ¦   +---weddings
+    ¦   ¦       +---1920x1200
+    ¦   ¦       ¦       1-large.jpg
+    ¦   ¦       ¦       2-large.jpg
+    ¦   ¦       ¦       3-large.jpg
+    ¦   ¦       ¦       4-large.jpg
+    ¦   ¦       ¦       5-large.jpg
+    ¦   ¦       ¦       6-large.jpg
+    ¦   ¦       ¦       7-large.jpg
+    ¦   ¦       ¦       
+    ¦   ¦       +---480x300
+    ¦   ¦               1-thumb.jpg
+    ¦   ¦               2-thumb.jpg
+    ¦   ¦               3-thumb.jpg
+    ¦   ¦               4-thumb.jpg
+    ¦   ¦               5-thumb.jpg
+    ¦   ¦               6-thumb.jpg
+    ¦   ¦               7-thumb.jpg
+    ¦   ¦               
+    ¦   +---icons
+    ¦   ¦       1-icon-bouquet-steel.svg
+    ¦   ¦       1a-icon-bouquet-white.svg
+    ¦   ¦       1b-icon-bouquet-gold.svg
+    ¦   ¦       2-icon-bride-groom-carried-steel.svg
+    ¦   ¦       2a-icon-bride-groom-carried-white.svg
+    ¦   ¦       2b-icon-bride-groom-back-2-back-gold.svg
+    ¦   ¦       2c-icon-bride-groom-back-to-back-steel.svg
+    ¦   ¦       2d-icon-bride-groom-face-to-face-gold.svg
+    ¦   ¦       2e-icon-bride-groom-face-to-face-steel.svg
+    ¦   ¦       2f-icon-bride-groom-back-to-back-white.svg
+    ¦   ¦       2g-icon-bride-groom-face-to-face-white.svg
+    ¦   ¦       3-icon-wine-glasses-steel.svg
+    ¦   ¦       3a-icon-wine-glasses-white.svg
+    ¦   ¦       3b-icon-wine-glasses-gold.svg
+    ¦   ¦       4-icon-dove-steel.svg
+    ¦   ¦       4a-icon-dove-white.svg
+    ¦   ¦       4b-icon-dove-gold.svg
+    ¦   ¦       5a-icon-scissors.svg
+    ¦   ¦       chevron-left.svg
+    ¦   ¦       chevron-right.svg
+    ¦   ¦       florist-Working.svg
+    ¦   ¦       florist_standing.svg
+    ¦   ¦       hand_holding_mobile_phone.svg
+    ¦   ¦       pink_pickup_truck.svg
+    ¦   ¦       white-email-icon.svg
+    ¦   ¦       white-phone-icon.svg
+    ¦   ¦       
+    ¦   +---logos
+    ¦           aqua-dk-logo.svg
+    ¦           aqua-lt-logo.svg
+    ¦           aqua-md-logo.svg
+    ¦           auqu-origin-logo.svg
+    ¦           black-logo.svg
+    ¦           blush-pink-logo.svg
+    ¦           lime-cream-logo.svg
+    ¦           logo-gold.svg
+    ¦           logo-navy.svg
+    ¦           logo-white.svg
+    ¦           mustard-logo.svg
+    ¦           papaya-logo.svg
+    ¦           white-logo.svg
+    ¦           
+    +---js
+    ¦       alert.js
+    ¦       googleReviews.js
+    ¦       jquery.js
+    ¦       project.js
+    ¦       
+    +---sass
+        ¦   main.scss
+        ¦   
+        +---abstracts
+        ¦       _colors.css
+        ¦       _colors.scss
+        ¦       _fonts.scss
+        ¦       _index.scss
+        ¦       
+        +---base
+        ¦       _index.scss
+        ¦       _mixins.css
+        ¦       _mixins.scss
+        ¦       _reset.scss
+        ¦       
+        +---components
+        ¦       _grid.scss
+        ¦       _index.scss
+        ¦       
+        +---fonts
+        ¦   +---fontDisplay
+        ¦   ¦       font.woff
+        ¦   ¦       font.woff2
+        ¦   ¦       
+        ¦   +---fontHeadline
+        ¦   ¦       font.woff
+        ¦   ¦       font.woff2
+        ¦   ¦       
+        ¦   +---fontScript
+        ¦           font.woff
+        ¦           font.woff2
+        ¦           
+        +---pages
+                _about.scss
+                _contact.scss
+                _footer.scss
+                _header-nav.scss
+                _header-slide.scss
+                _header.scss
+                _index.scss
+                _navigation.scss
+                _photo_feature.scss
+                _section-2.scss
+                _section-3.scss
+                _section-4.scss
+                _section-5.scss
+                _slideImages.scss
+                _text_feature.scss
+                

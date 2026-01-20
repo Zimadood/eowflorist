@@ -1,0 +1,123 @@
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+/*Top of Landing Page Header*/
+/* MOBILE FIRST 17.5em = 280px*/
+
+
+@include breakpoint('phone-sm') {
+  .flash {
+    grid-column: 1 / -1;
+    grid-row: 1 / 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    width: 100VW;
+    background-color: c.$color-secondary;
+    
+  }
+
+  .header-brand {
+    box-sizing: border-box;
+    background-color: c.$color-theme-grey-lt;
+    position: relative;
+    grid-row: 2 / 3;
+    grid-column: 1 / 5;
+    /* Adjust the height here */
+    min-height: 20rem;
+    max-height: min-content;
+    /* Add a max-height to prevent overflow */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border: solid 1.4px c.$color-theme-gold;
+    outline: 0.5px solid c.$color-theme-gold;
+    outline-offset: -6px;
+    overflow: auto;
+    /* This will add a scrollbar if the content overflows the .header-brand element */
+  }
+
+.brand-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    min-height: min-content;
+    width: 100%;
+    margin-top: 0.7rem;
+    margin-bottom: 1.25rem;
+    padding-top: 0;
+    padding-bottom: 0;
+
+
+    .brand-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      align-content: center;
+      height: 12rem;
+      width: 12rem;
+      margin-top: 0.25rem;
+      margin-bottom: 1rem;
+      margin-left: auto;
+      margin-right: auto;
+      
+      img {
+        height: 100%;
+        width: 100%;
+      }
+    }
+
+    .shop-title {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      align-content: center;
+      padding: 0;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-family: f.$font-headline;
+      font-size: f.$font-size-normal-plus *1.35;
+      font-weight: f.$font-weight-bold;
+      color: c.$color-theme-gold;
+      letter-spacing: 4.5px;
+
+
+    }
+
+    .shop-established {
+      grid-row: 4 / 5;
+      margin-bottom: 1em;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 0;
+      padding-bottom: 0;
+      margin-top: 0;
+      margin-bottom: 1rem;
+      margin-left: auto;
+      margin-right: auto;
+
+      h3 {
+        font-family: f.$font-headline;
+        font-weight: f.$font-weight-bold;
+        font-size: f.$font-size-normal-plus *1.2;
+        color: c.$color-theme-gold;
+        letter-spacing: 4.5px;
+      }
+    }
+  }
+  .header-nav {
+    display: none;
+  }
+}

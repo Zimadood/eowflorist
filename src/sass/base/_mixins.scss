@@ -1,0 +1,53 @@
+/*From mixin file*/
+/*Define variables for breakpoints*/
+/*Label files bp1, bp2 for easier to follow file system*/
+
+
+/*VARIABLES*/
+/*VARIABLES MIXINS.scss*/
+$breakpoints: (
+  phone-sm: 20em,           /* phone-sm min-width 17.5em[280px]*/
+  phone-md: 20em,             /* phone-md min-width 20em [320px]*/
+  tablet: 36.2em,             /* tablet min-width 36.2em [560px]*/
+  tablet-portrait: 48em,      /* tablet-portrait min-width 48em [768px]*/
+  tablet-landscape: 64em,     /* tablet-landscape min-width 64em [1024px]*/
+  laptop: 81.25em,            /* laptop min-width 81.25em [1300px]*/
+  desktop: 92.5em,            /* desktop min-width 92.5em [1480px]*/         
+  desktop-lg: 100em,          /* desktop-lg min-width 100em [1600px]*/
+);
+
+/*MOBILE FIRST*/
+@mixin breakpoint($name) {
+  @if not map-has-key($breakpoints, $name) {
+    @warn "Invalid breakpoint `#{$name}`.";
+  }
+  @else {
+    @debug "Breakpoint value: #{map-get($breakpoints, $name)}";
+    @media (min-width: map-get($breakpoints, $name)) {
+      @content;
+    }
+  }
+}
+
+/*RETINA DISPLAYS*/
+@mixin retina {
+  @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) { 
+    @content;
+  }
+}
+
+  
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+

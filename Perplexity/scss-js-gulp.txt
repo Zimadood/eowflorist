@@ -1,0 +1,1845 @@
+Separate SASS, (beginner dart-sass) code.
+
+##-header-nav.scss-##
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+/*Top of Landing Page Header*/
+/* MOBILE FIRST 17.5em = 280px*/
+
+/*HEADER NAVBAR SPANS LEFT TO RIGHT CENTRALLY*/
+@include breakpoint('tablet-landscape') {
+.header-nav {
+ position: relative;
+ grid-column: 2 / -2;
+ grid-row: 2 / 3;
+ display: grid;
+ grid-template-columns: 1fr repeat(3, minmax(min-content, max-content)) 1fr;
+ justify-content: center;
+ align-items: center;
+ align-content: center;
+ height: 4rem;
+ border-top: 0.1rem solid c.$color-black;
+ border-bottom: 0.1rem solid c.$color-black;
+ margin-bottom: 1rem;
+}
+
+.header-nav-list {
+ position: inherit;
+ grid-column: 3 / -3;
+ grid-row: 3 / 4;
+ display: grid;
+ grid-template-columns: repeat(6, minmax(13em, 1fr));
+ justify-content: center;
+ align-items: center;
+ align-content: center;
+ grid-column-gap: 5em;
+ padding: .8rem 0;
+ z-index: 1000;
+}
+
+
+.header-nav-item-1 {
+ grid-column: 1/2;
+}
+.header-nav-item-2 {
+ grid-column: 2/3;
+}
+.header-nav-item-3 {
+ grid-column: 3/4;
+}
+.header__nav__item-4 {
+ grid-column: 4/5;
+}
+.header-nav-item-5 {
+ grid-column: 5/6;
+}
+.header-nav-item-6 {
+ grid-column: 6/7;
+}
+
+.header-nav-item {
+ display: grid;
+ list-style: none;
+ text-decoration: none;
+ text-transform: uppercase;
+ text-align: center;
+ padding: .5rem 0;
+ transition: all .5s .3s;
+
+ .header-nav-link {
+   font-family: f.$font-primary;
+   font-weight: f.$font-weight-normal-plus;
+   font-size: f.$font-size-normal *1.25;
+   color: c.$color-text-black;
+ }
+}
+
+.header-nav-item:hover .header-nav-link {
+ background-color: c.$color-primary-dark;
+ color: #fff;
+}
+
+.header-nav-link::before,
+.header-nav-link::after {
+   content: "";
+   width: 0;
+   height: .1rem;
+   background-color: c.$color-primary-dark;
+   display: block;
+   transition: width .3s cubic-bezier(.55, 0, .98, .54), background-color .5s .3s;
+}
+
+.header-nav-link::after {
+ justify-self: end;
+}
+
+.header-nav-item:hover .header-nav-link::before,
+.header-nav-item:hover .header-nav-link::after {
+   width: 100%;
+   background-color: #fff;
+}
+
+.second-nav-item:first-child {
+ position: relative;
+}
+
+.header {
+ font-family: f.$font-headline;
+ font-size: f.$font-size-normal-plus;
+ margin-left: auto;
+ margin-right: auto;
+ margin-bottom: 1em;
+}
+
+.header-nav-item-1 {
+ grid-column: 1/2;
+}
+.header-nav-item-2 {
+ grid-column: 2/3;
+}
+.header-nav-item-3 {
+ grid-column: 3/4;
+}
+.header__nav__item-4 {
+ grid-column: 4/5;
+}
+.header-nav-item-5 {
+ grid-column: 5/6;
+}
+.header-nav-item-6 {
+ grid-column: 6/7;
+}
+
+.header-nav-link {
+ display: grid;
+ list-style: none;
+ text-decoration: none;
+ text-transform: uppercase;
+ text-align: center;
+ font-family: f.$font-primary;
+ font-weight: f.$font-weight-normal;
+ font-size: f.$font-size-normal-plus;
+ color: c.$color-text-black;
+ padding: .8rem 0;
+ transition: all .5s .3s;
+}
+
+.header-nav-item:hover .header-nav-link {
+ background-color: c.$color-primary-dark;
+ color: #fff;
+}
+
+.header-nav-link::before,
+.header-nav-link::after {
+ content: "";
+ width: 0;
+ height: .1rem;
+ background-color: c.$color-primary-dark;
+ display: block;
+ transition: width .3s cubic-bezier(.55, 0, .98, .54), background-color .5s .3s;
+}
+
+.header-nav-link::after {
+ justify-self: end;
+}
+
+.header-nav-item:hover .header-nav-link::before,
+.header-nav-item:hover .header-nav-link::after {
+ width: 100%;
+ background-color: #fff;
+}
+
+.second-nav-item:first-child {
+ position: relative;
+}
+
+} /*End of header-nav $breakpoint tablet-landscape*/
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+##=header-slide.scss
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+
+@include breakpoint('phone-sm') {
+
+  .header-feature {
+    position: relative;
+    grid-column: 1 / -1;
+    grid-row: 3 / 4;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    height: 65vh;
+    width: 100vw;
+    margin: auto auto;
+    overflow: hidden;
+    padding-bottom: 2rem; 
+}
+
+.slide {
+    grid-row: 1/-1;
+    grid-column: 1/-1;
+    width: 100vw;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-rows:  1fr auto 1fr;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    overflow: hidden;
+    transition: opacity 1s ease-in-out;
+    -webkit-transition: opacity 1s ease-in-out;
+    -moz-transition: opacity 1s ease-in-out;
+    -ms-transition: opacity 1s ease-in-out;
+    -o-transition: opacity 1s ease-in-out;
+    background-size: cover; // Add this line
+    background-position: center; // Add this line
+}
+  .slide-theme {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr repeat(7,minmax(min-content, max-content)) 1fr;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    row-gap: 0.75em;
+    height: auto;
+    max-height: 43em;
+    min-width: auto;
+    max-width: 40em;
+    padding: 1.75rem;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 16px;
+    transition: box-shadow 0.3s ease;
+    outline: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(164, 241, 223, 0.08);
+    box-shadow: 0 0.5px 1px #fff, 
+    0 -0.5px 0.5px #666, 
+    inset 0 -0.5px 0.5px rgba(0,0,0,0.5), 
+    inset 0 0.5px 0.5px rgba(255,255,255,0.8); 
+    border: 0.5px solid rgba(164, 241, 223, 0.1); // Reduced opacity to 0.1
+    backdrop-filter: blur(1.4px);
+    overflow: hidden;
+    z-index: 1;
+    -webkit-backdrop-filter: blur(1.4px);
+ }
+
+/*! GLOBAL STYLING NO MEDIA QUERY REQUIRED */
+ .slide-theme::before {
+   content: '';
+   width: 100%;
+   height: 100%;
+   background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.4), transparent);
+   position: absolute;
+   top: 0;
+   left: -100%;
+   transform: skewX(0deg);
+ }
+
+ .slide-theme.shimmer::before {
+  animation: shimmer 1.8s;
+  animation-fill-mode: both;
+}
+
+ .slide-theme.hide-shimmer::before {
+   visibility: hidden;
+ }
+
+ @keyframes shimmer {
+  0%, 100% { 
+    left: -100%; 
+  }
+  50% { 
+    left: 100%; 
+  }
+}
+
+.shop-name {
+    display: none;
+    grid-row: 1 / 2;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    height: auto;
+    text-align: center;
+    min-width: 100%;
+    padding-top:  1rem;
+    padding-left: 2em;
+    padding-right:2em ;
+  
+    h1 {
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+      line-height: 1.5;
+      font-size: f.$font-size-xl *2.25;
+      font-family: f.$font-script;
+      color: c.$color-alt-white;
+      font-weight: f.$font-weight-bold;
+      z-index: 100;
+    }
+  }
+
+.theme-caption {
+    grid-row: 2 / 3;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    min-height: min-content;
+    text-align: center;
+    min-height: min-content;
+    min-width: 100%;
+  
+  h2 {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    line-height: 1.5;
+    font-family: f.$font-primary;
+    color: c.$color-alt-white;
+    font-size: f.$font-size-normal-plus *1.25;
+    letter-spacing: f.$letter-space-normal;
+    font-weight: f.$font-weight-bold;
+    z-index: 100;
+    }
+  }
+
+.florist-name {
+    grid-row: 4 / 5;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    text-align: center;
+    height: auto;
+    min-width: 100%;
+    padding-bottom: 0;
+    margin-top: 1rem;
+    z-index: 100;
+      
+  p {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    font-family: f.$font-primary;
+    color: c.$color-alt-white;
+    font-size: f.$font-size-normal-plus *1.35;
+    letter-spacing: f.$letter-space-headline-sans;
+    font-weight: f.$font-weight-bold;
+    line-height: 1.5;
+    }
+  }
+
+.theme-icon {
+    grid-row: 5 / 6;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    height: auto;
+    min-width: 100%;
+    margin-top: 1.25em;
+    padding-bottom: 0;
+  
+    img {
+      height: 8rem;
+      width: auto;
+      z-index: 100;
+    }
+  }
+
+  .phone {
+    position: relative;
+    display: inline-flex;
+    grid-row: 8 / 9;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+ 
+    .phone-icon::before {
+     content: "";
+     display: inline-block;
+     margin-right: 1em;
+     vertical-align: middle;
+   }
+ 
+    img {
+     display: inline-block;
+     height: 2rem;
+     width: auto;
+     margin-right: 1rem
+   }
+ 
+ a {
+     display: inline-block;
+     list-style: none;
+     text-decoration: none;
+     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+     color: c.$color-alt-white;
+     font-family: f.$font-primary;
+     font-size: f.$font-size-normal-plus;
+     letter-spacing: f.$letter-space-headline-sans;
+     font-weight: f.$font-weight-bold;
+    }
+ }
+
+.email {
+  position: relative;
+  display: inline-flex;
+  grid-row: 9 / 10;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+  min-width: 100%;
+  height: auto;
+  margin-bottom: 2rem;
+
+  img {
+   height: 2rem;
+   width: auto;
+   margin-right: 1rem;
+  }
+
+ .email-icon::before {
+   content: "";
+   display: inline-block;
+   margin-right: 1em;
+   vertical-align: middle;
+ }
+
+  a {
+   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+   line-height: 1.5;
+   display: inline-block;
+   list-style: none;
+   text-decoration: none;
+   color: c.$color-alt-white;
+   font-family: f.$font-primary;
+   font-size: f.$font-size-normal-plus *1.2;
+   letter-spacing: f.$letter-space-headline-sans;
+   font-weight: f.$font-weight-bold;
+  }
+}
+
+
+.control {
+  position: absolute;
+  top: 0;
+  width: 17vw;
+  height: calc(100% - 2rem);
+  background-color: c.$color-arrow-bgGrey;
+  opacity: 0.3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: opacity 0.5s linear;
+  z-index: 100;
+}
+
+.arrows-visibility {
+  opacity: 0;
+}
+
+.control:hover {
+  opacity: 1;
+}
+
+.left-arrow {
+  left: 0%;
+}
+
+.right-arrow {
+  right: 0%;
+}
+
+.arrow {
+  height: 3rem;
+  width: auto;
+}
+
+
+.slider__btn {
+  position: absolute;
+  background: none;
+  display: inline-block;
+  top: 50%;
+  border: none;
+  opacity: 0.4;
+  cursor: pointer;
+}
+
+.play-pause {
+  cursor: pointer;
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+}
+
+.play-pause i {
+  color: #fcf1f1;
+  font-size: 20px;
+}
+}
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+header.scss
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+/*Top of Landing Page Header*/
+/* MOBILE FIRST 17.5em = 280px*/
+
+
+@include breakpoint('phone-sm') {
+  .flash {
+    grid-column: 1 / -1;
+    grid-row: 1 / 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    width: 100VW;
+    background-color: c.$color-secondary;
+    
+  }
+
+  .header-brand {
+    box-sizing: border-box;
+    background-color: c.$color-theme-grey-lt;
+    position: relative;
+    grid-row: 2 / 3;
+    grid-column: 1 / 5;
+    /* Adjust the height here */
+    min-height: 20rem;
+    max-height: min-content;
+    /* Add a max-height to prevent overflow */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border: solid 1.4px c.$color-theme-gold;
+    outline: 0.5px solid c.$color-theme-gold;
+    outline-offset: -6px;
+    overflow: auto;
+    /* This will add a scrollbar if the content overflows the .header-brand element */
+  }
+
+.brand-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    min-height: min-content;
+    width: 100%;
+    margin-top: 0.7rem;
+    margin-bottom: 1.25rem;
+    padding-top: 0;
+    padding-bottom: 0;
+
+
+    .brand-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      align-content: center;
+      height: 12rem;
+      width: 12rem;
+      margin-top: 0.25rem;
+      margin-bottom: 1rem;
+      margin-left: auto;
+      margin-right: auto;
+      
+      img {
+        height: 100%;
+        width: 100%;
+      }
+    }
+
+    .shop-title {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      align-content: center;
+      padding: 0;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-family: f.$font-headline;
+      font-size: f.$font-size-normal-plus *1.35;
+      font-weight: f.$font-weight-bold;
+      color: c.$color-theme-gold;
+      letter-spacing: 4.5px;
+
+
+    }
+
+    .shop-established {
+      grid-row: 4 / 5;
+      margin-bottom: 1em;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 0;
+      padding-bottom: 0;
+      margin-top: 0;
+      margin-bottom: 1rem;
+      margin-left: auto;
+      margin-right: auto;
+
+      h3 {
+        font-family: f.$font-headline;
+        font-weight: f.$font-weight-bold;
+        font-size: f.$font-size-normal-plus *1.2;
+        color: c.$color-theme-gold;
+        letter-spacing: 4.5px;
+      }
+    }
+  }
+  .header-nav {
+    display: none;
+  }
+}
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+_navigation.scss
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+/*HEADER NAVBAR NOT TO BE MISTAKEN FOR SIDEBAR NAV*/
+
+/*END OF HEADER NAVBAR NOT TO BE MISTAKEN FOR SIDEBAR NAV*/
+/*inside sidebar parent*/
+
+@include breakpoint(phone-sm) {
+
+  .sidebar {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+/*Checked HAPPY With this HAMBURGER code*/
+.hamburger {
+  background-color: #fc09091a;
+  min-width:  5rem;
+  min-height: 5rem;
+  position: fixed;
+  top: 4.5rem;
+  right:8%;
+  outline: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: min-content;
+  z-index: 3050;
+  transition: all 1s;
+  -webkit-transition: all 1s;
+  -moz-transition: all 1s;
+  -ms-transition: all 1s;
+  -o-transition: all 1s; 
+
+@include breakpoint('phone-sm'){
+    background-color: red;                    /* phone-sm min-width 17.5em[280px]*/
+  }
+ @include breakpoint('phone-md') {
+    background-color: #faf603;               /* phone-md min-width 20em [320px]*/
+  }
+  @include breakpoint('tablet') {
+    background-color: #fb46b8;                /* tablet min-width 36.2em [560px]*/
+  }
+  @include breakpoint('tablet-portrait') {
+    background-color: #1e02be;                 /* tablet-portrait min-width 48em [768px]*/
+  }
+  @include breakpoint('tablet-landscape') {
+    background-color: #2fb90d70;                /* tablet-landscape min-width 64em [1024px]*/
+  }
+  @include breakpoint('laptop') {
+    background-color: #02d9fa;                  /* laptop min-width 81.25em [1300px]*/
+  }
+  @include breakpoint('desktop') {
+    background-color: #fea705;                   /* desktop min-width 92.5em [1480px]*/
+  }
+  @include breakpoint('desktop-lg') {
+    background-color: #fa0202f9;                 /* desktop-lg min-width 100em [1600px]*/
+  }
+}
+
+
+.change .hamburger-menu {
+ background-color: transparent;
+}
+
+.line {
+  width: 30px;
+  height: 3px; 
+  background-color: c.$color-primary-dark;
+  margin: 2px 0 1px; 
+  transform-origin: right;
+  transition: all 0.5s;
+}
+
+.change .line-1 {
+  transform: rotate(-40deg) translateY(-5px);
+  background-color: c.$color-primary-dark;
+  -webkit-transform: rotate(-40deg) translateY(-5px);
+  -moz-transform: rotate(-40deg) translateY(-5px);
+  -ms-transform: rotate(-40deg) translateY(-5px);
+  -o-transform: rotate(-40deg) translateY(-5px);
+}
+
+.change .line-2 {
+  opacity: 0;
+}
+
+.change .line-3 {
+  transform: rotate(40deg) translateY(5px);
+  background-color: c.$color-primary-dark;
+  -webkit-transform: rotate(40deg) translateY(5px);
+  -moz-transform: rotate(40deg) translateY(5px);
+  -ms-transform: rotate(40deg) translateY(5px);
+  -o-transform: rotate(40deg) translateY(5px);
+}
+
+
+/*Navbar Contents incl Links Position Animation and Styles*/
+.change.nav-content {
+  position: fixed;
+  top: 0;
+  right: 0;
+  display: grid;
+  grid-template-columns:1fr 1fr 1fr;
+  grid-template-rows: 1fr repeat(7, 1fr) 1fr;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  height: 100vh;
+  max-width: 60%;
+  background-color: c.$color-theme-gold;
+  border: solid 2px c.$color-theme-grey-dk;
+  outline: 1.2px solid c.$color-theme-grey-dk;
+  outline-offset: -8px;
+
+  z-index: 3000;
+  transform: translateX(0);
+  transition: transform 0.4s ease-in-out;
+  -webkit-transition: transform 0.4s ease-in-out;
+  -moz-transition: transform 0.4s ease-in-out;
+  -ms-transition: transform 0.4s ease-in-out;
+  -o-transition: transform 0.4s ease-in-out;
+  -webkit-transform: translateX(0);
+  -moz-transform: translateX(0);
+  -ms-transform: translateX(0);
+  -o-transform: translateX(0);
+}
+
+.nav-list {
+  grid-column: 2 / 3;
+  grid-row: 2 / 8;
+  position: relative;
+  display: grid;
+  grid-auto-rows:minmax(6rem, max-content);
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+  grid-row-gap: 1rem;
+  padding: 1rem 1rem 1rem 1rem;
+  height: 100%;
+  max-width: min-content;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.nav-list li {
+  display: grid;
+  justify-content: start;
+  align-items: start;
+  align-content: center;
+  text-align: left;
+  padding: 1rem 1rem 1rem 1rem;
+  width: 100%;
+}
+
+.nav-list li a {
+  color: c.$color-theme-grey-dk;
+  font-family: f.$font-headline;
+  font-size: f.$font-size-normal *1.2;
+  font-weight: f.$font-weight-heavy;
+  letter-spacing: 3px;
+  list-style: none;
+  text-decoration: none;
+  padding: .75rem .75rem .75rem .75rem;
+}
+
+.change .nav-list {
+  opacity: 9;
+  visibility: visible;
+}
+
+.nav-list .nav-item-1 {
+  grid-row: 2 / 3;
+}
+
+.nav-list .nav-item-2 {
+  grid-row: 3 / 4;
+}
+
+.nav-list .nav-item-3 {
+  grid-row: 4 / 5;
+}
+
+.nav-list .nav-item-4 {
+  grid-row: 5 / 6;
+}
+
+.nav-list .nav-item-5 {
+  grid-row: 6 / 7;
+}
+
+.nav-list .nav-item-6 {
+  grid-row: 7 / 8;
+}
+
+/*Animated Nav List Buttons*/
+.nav-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 1rem 1rem 1rem 0;
+  margin: 0;
+  z-index: 10400;
+}
+
+.nav-link {
+  display: grid;
+  list-style: none;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: f.$font-primary;
+  font-weight: f.$font-weight-normal;
+  font-size: f.$font-size-normal-plus;
+  color: c.$color-theme-grey-dk;
+  padding: .8rem 0;
+  transition: all .5s .3s;
+}
+
+.nav-item:hover .nav-link {
+  background-color: c.$color-theme-grey-dk;
+  color: c.$color-theme-gold;
+}
+
+.nav-link::before,
+.nav-link::after {
+  content: "";
+  content: "";
+  width: 0;
+  height: .1rem;
+  background-color: c.$color-theme-grey-dk;
+  display: block;
+  transition: width .3s cubic-bezier(.55, 0, .98, .54), background-color .5s .3s;
+}
+
+.nav-link::after {
+  justify-self: end;
+}
+
+.nav-item:first-child {
+  position: relative;
+}
+
+.nav-list li a {
+  color: c.$color-theme-grey-dk;
+  font-family: f.$font-headline;
+  font-size: f.$font-size-normal * 1.2;
+  font-weight: f.$font-weight-heavy;
+  letter-spacing: 3px;
+  list-style: none;
+  text-decoration: none;
+  padding: .75rem;
+}
+
+.change.nav-list {
+  opacity: 0.9;
+  visibility: visible;
+}
+
+.nav-list .nav-item-1 {
+  grid-row: 2 / 3;
+}
+
+.nav-list .nav-item-2 {
+  grid-row: 3 / 4;
+}
+
+.nav-list .nav-item-3 {
+  grid-row: 4 / 5;
+}
+
+.nav-list .nav-item-4 {
+  grid-row: 5 / 6;
+}
+
+.nav-list .nav-item-5 {
+  grid-row: 6 / 7;
+}
+
+.nav-list .nav-item-6 {
+  grid-row: 7 / 8;
+}
+
+.nav-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 1rem 1rem 1rem 0;
+  margin: 0;
+  z-index: 10400;
+}
+
+.nav-link {
+  display: grid;
+  list-style: none;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: f.$font-primary;
+  font-weight: f.$font-weight-normal;
+  font-size: f.$font-size-normal-plus;
+  color: c.$color-text-black;
+  padding: .8rem 0;
+  transition: all .5s .3s;
+}
+
+.nav-item:hover .nav-link {
+  background-color: c.$color-theme-grey-dk;
+  color: c.$color-theme-gold;
+}
+
+.nav-link::before,
+.nav-link::after {
+  content: "";
+  width: 0;
+  height: .1rem;
+  background-color: c.$color-theme-grey-dk;
+  display: block;
+  transition: width .3s cubic-bezier(.55, 0, .98, .54), background-color .5s .3s;
+}
+
+.nav-link::after {
+  justify-self: end;
+}
+
+.nav-item:hover .nav-link::before,
+.nav-item:hover .nav-link::after {
+  width: 100%;
+  background-color: c.$color-theme-gold;
+}
+
+.nav-item:first-child {
+  position: relative;
+}
+} /*END OF HAMBURGER */
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+_section-2.scss
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+
+@include breakpoint('phone-sm') { 
+.section-2-container {
+  position: relative;
+  background-color: c.$color-white;
+  grid-row: 4 / 5;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  height: min-content;
+  row-gap: 2.5rem;
+  width: 97vw;
+  margin: 1.5rem auto;
+}
+
+.sect-2-feature {
+  background-color: c.$color-white-linen;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  align-items: center; 
+  text-align: center;
+  height: 65rem;
+  width: 100%;
+  padding: 2rem 0;
+
+
+  .feature-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: c.$color-secondary-lt;
+    border-radius: 50%;
+    height: 15rem;
+    width: 15rem;
+    padding: 3px;
+    margin-top: 1.7rem;
+    margin-bottom: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid 0.75px c.$color-grey;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    
+    img {
+      height: 92%;
+      width: 92%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .feature-icon-2 {
+      padding-left: 15%;
+    }
+  }
+
+  h2 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    font-family: f.$font-headline;
+    font-size: f.$font-size-normal-plus *1.75;
+    font-weight: f.$font-weight-normal-plus *1.5;
+    color: c.$color-theme-grey-dk;
+  }
+
+  p {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: f.$font-primary;
+    font-weight: f.$font-weight-normal-plus;
+    font-size: f.$font-size-normal-plus;
+  }
+
+  .btn-box {
+    background-color: c.$color-alt-white;
+    grid-row: 4 / 5;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    height: 8rem;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0;
+    overflow: hidden;
+
+  .btn-contact {
+    display: inline-block;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    height: 6rem;
+    width: 90%; 
+    background-color: c.$color-theme-grey-lt;
+    border: none; 
+    padding: 1rem 2rem;
+    margin-left: auto; 
+    margin-right: auto; 
+    text-align: center;
+    text-decoration: none; 
+    cursor: pointer; 
+
+    a {
+      list-style: none;
+      text-decoration: none;
+      font-family: f.$font-primary; 
+      font-size: f.$font-size-normal-plus *1.5; 
+      font-weight: f.$font-weight-bold;
+      color: c.$color-theme-gold;
+    }
+  
+    // Add hover effect
+    &:hover {
+      background-color: darken(c.$color-primary, 10%); 
+    }
+  
+    // Add focus effect
+    &:focus {
+      outline: none; 
+      box-shadow: 0 0 0 3px lighten(c.$color-primary, 40%); 
+    }
+   }
+  }
+ }
+}
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+
+_section-3.scss
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+
+/*SECTION THREE FLOWER DEPARTMENTS*/
+@include breakpoint('phone-sm') {
+  .section-3-container {
+    background-color: c.$color-white-linen;
+    position: relative;
+    grid-row: 5 / 6;
+    grid-column: 1 / 5;
+    display: grid;
+    grid-template-columns: 1fr min-content 1fr;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 5rem 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    min-height: min-content;
+    row-gap: 3.5rem;
+    padding: 0;
+    margin: 2em 0;
+
+    /* Title Start*/
+    .section-3-title-container {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      width: 97%;
+      height: min-content;
+      max-height: min-content;
+      margin: auto auto;
+      padding: 0;
+      flex: 1;
+
+      h1 {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        width: 100%;
+        min-height: min-content;
+        font-family: "Lato", serif;
+        font-size: 4em;
+        font-weight: 600;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+      }
+
+      p {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        width: 97%;
+        height: min-content;
+        font-family: "Lato", serif;
+        font-size: 2em;
+        font-weight: 500;
+        text-align: center;
+        padding: 0 1.2em 1.2em 1.2em;
+      }
+    }
+    /* Title End*/
+
+    .feature-container {
+      background-color: c.$color-white-linen;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 97%;
+      height: min-content;
+    }
+
+    .carousel-container {
+      position: relative;
+      margin: 0.5em 0;
+      width: 97%;
+      height: min-content;
+      overflow: hidden;
+      z-index: 2000;
+    }
+
+    .carousel-images {
+      position: relative;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      height: 40rem;
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      background-blend-mode: overlay;
+      transition: background-image 1s ease-in-out; /* Smooth transition for background image */
+    }
+
+    .bouquets-images {
+      background-image: url('../img/gallery/bouquets/480x300/1-thumb.jpg');
+      background-color: rgba(0, 0, 0, 0.2); /* Adjust the rgba value as needed */
+    }
+
+    .weddings-images {
+      background-image: url('../img/gallery/weddings/480x300/1-thumb.jpg');
+      background-color: rgba(0, 0, 0, 0.3); /* Adjust the rgba value as needed */
+    }
+
+    .arrangements-images {
+      background-image: url('../img/gallery/arrangements/480x300/1-thumb.jpg');
+      background-color: rgba(0, 0, 0, 0.3); /* Adjust the rgba value as needed */
+    }
+
+    .sympathy-images {
+      background-image: url('../img/gallery/sympathy/480x300/1-thumb.jpg');
+      background-color: rgba(0, 0, 0, 0.3); /* Adjust the rgba value as needed */
+    }
+
+    .carousel-text-container {
+      width: 100%; /* Ensure full width for text */
+      height: min-content; /* Adjust height as needed */
+      padding: 10px 15px; /* Add padding to fine-tune spacing */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      row-gap: 2em;
+      text-align: center;
+      flex-grow: 1; /* Allow the text to grow */
+    }
+
+    .carousel-text-container h2 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 0;
+      margin-left: auto;
+      margin-right: auto;
+      height: min-content;
+      width: 100%;
+
+      font-family: "Lato", serif;
+      font-size: 3.5em;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: #000000;
+    }
+
+    .carousel-text-container p {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto;
+      height: min-content;
+      width: 100%;
+
+      font-family: "Lato", serif;
+      font-size: 1.8em;
+      font-weight: 500;
+      color: #000000;
+
+      text-align: center;
+    }
+
+    .carousel-text-container p span {
+      display: flex;
+      justify-content: center; /* Center the text within the span */
+      align-items: center;
+      width: 90%;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 25%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      text-align: center;
+      line-height: 30px;
+      font-size: 20px;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    .arrow.previous {
+      left: 0;
+    }
+
+    .arrow.next {
+      right: 0;
+    }
+
+    .page-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+  }
+}
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+_section-4.scss
+
+@use '../abstracts/colors' as c;
+@use '../abstracts/fonts' as f;
+@use '../base/mixins' as *;
+
+/*Section 4 css start*/
+@include breakpoint('phone-sm') {
+/*Google Review Main Parent Cpntainer*/
+ .section-4-container {
+  position: relative;
+  grid-column: 1 / -1;
+  grid-row: 6 / 7;
+  display: flex;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  height: min-content;
+  width: 100%;
+  padding: 5rem 0;
+  background-color: c.$color-theme-grey-dk;
+  border: solid 1.4px c.$color-theme-gold;
+  outline: 0.5px solid c.$color-theme-gold;
+  outline-offset: -6px;
+  overflow: auto;
+
+  /*Google Revieew's Header "What Our Customers Say*/
+  .eWlnOb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: min-content;
+    width: 100%;
+    color: c.$color-theme-gold;
+    font-family: f.$font-primary;
+    font-size: f.$font-size-large *2.07;
+   }
+/*Actual Google Reviews Widget Placed Inside Parent Container*/
+    .review-container {
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+      margin-left: 1.5rem;
+      margin-right: 1.5rem;
+
+      .google-reviews {
+        .es-main-container,
+        .swiper-slide.es-ai-summary-list-item-text,
+        .es-review-content {
+          font-family: f.$font-primary;
+          color: c.$color-black;
+          font-weight: 500;
+        }
+
+        /*Collapsed Customer Review*/
+        .es-review-content-text {
+          font-family: f.$font-primary;
+          font-weight: 600;
+          color: c.$color-black;
+        }
+
+        /* POPUP deep nested last child */
+        .es-main-container .es-review-content .es-review-content-text:last-child {
+          font-family: f.$font-primary;
+          font-weight: 600 !important; // Adjust the weight as needed
+          color: c.$color-black !important;
+        }
+      }
+    }
+  }
+}
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+project.js
+
+// Hamburger and Click outside nav to close variables
+const menuIcon = document.querySelector('.hamburger-menu');
+const navbar = document.querySelector('.sidebar');
+const navContent = document.querySelector('.nav-content');
+const body = document.querySelector('body');
+
+menuIcon.addEventListener('click', () => {
+    navbar.classList.toggle('change');
+    navContent.classList.toggle('change');
+    console.log('clicked');
+});
+
+body.addEventListener('click', (event) => {
+    if (!navbar.contains(event.target) && !navContent.contains(event.target)) {
+        navbar.classList.remove('change');
+        navContent.classList.remove('change');
+    }
+});
+
+/**
+ * Event listener for the scroll event.
+ * Changes the opacity of the hamburger element based on the scroll position.
+ * @param {Event} event - The scroll event object.
+ */
+window.addEventListener('scroll', function() {
+    var hamburger = document.querySelector('.hamburger');
+    if (window.scrollY > 0) {
+        hamburger.style.transition = 'opacity 0.15s';
+        hamburger.style.opacity = '0';
+    } else {
+        hamburger.style.transition = 'opacity 0.15s';
+        hamburger.style.opacity = '1';
+    }
+
+    clearTimeout(hamburger.fadeTimeout);
+    hamburger.fadeTimeout = setTimeout(function() {
+        hamburger.style.transition = 'opacity 0.15s';
+        hamburger.style.opacity = '1';
+    }, 500);
+
+    console.log(window.scrollY);
+});
+
+// slider variables
+let current = 1,
+    playPauseBool = true,
+    interval;
+const changeSlides = () => {
+    const slideList = document.querySelectorAll(".slide");
+    const slides = Array.from(slideList);
+
+    if (current > slides.length) {
+        current = 1;
+    } else if (current < 1) {
+        current = slides.length;
+    }
+
+    slides.forEach((slide, index) => {
+        if (index + 1 === current) {
+            slide.style.opacity = "1";
+        } else {
+            slide.style.opacity = "0";
+        }
+    });
+
+    // Add delay before the next slide change
+    if (!playPauseBool) {
+        clearInterval(interval);
+        interval = setInterval(() => {
+            current++;
+            changeSlides();
+        }, 8000); // 5 seconds delay
+    } else {
+        clearInterval(interval);
+    }
+};
+
+const arrowVisibility = () => {
+    const arrows = document.querySelectorAll(".control");
+    Array.from(arrows).forEach(arrow => {
+        if (!playPauseBool) {
+            arrow.classList.add("arrows-visibility");
+        } else {
+            arrow.classList.remove("arrows-visibility");
+        }
+    });
+};
+
+const changePlayPause = () => {
+    const i = document.querySelector(".play-pause i");
+    const cls = i.classList[1];
+    if (cls === "fa-play") {
+        i.classList.remove("fa-play");
+        i.classList.add("fa-pause");
+    } else {
+        i.classList.remove("fa-pause");
+        i.classList.add("fa-play");
+    }
+};
+
+const playPause = () => {
+    playPauseBool = !playPauseBool;
+    arrowVisibility();
+    changePlayPause();
+
+    if (!playPauseBool) {
+        interval = setInterval(() => {
+            current++;
+            changeSlides();
+        }, 5000);
+    } else {
+        clearInterval(interval);
+    }
+};
+
+document.querySelector(".left-arrow").addEventListener("click", () => {
+    if (!playPauseBool) {
+        playPause();
+    }
+    current--;
+    changeSlides();
+});
+
+document.querySelector(".right-arrow").addEventListener("click", () => {
+    if (!playPauseBool) {
+        playPause();
+    }
+    current++;
+    changeSlides();
+});
+
+document.querySelector(".play-pause").addEventListener("click", () => {
+    playPause();
+});
+
+changeSlides();
+playPause();
+
+// slide Theme shimmer
+
+// Function to add shimmer effect THE BEST SO FAR BUT NOT PERPETUAL
+function addShimmer() {
+    this.classList.add('shimmer');
+    this.removeEventListener('mouseover', addShimmer);
+    setTimeout(() => {
+        this.classList.add('hide-shimmer');
+        this.classList.remove('shimmer');
+        this.addEventListener('mouseover', addShimmer);
+    }, 1800);
+}
+
+// Function to add mouseover event listener to a slide
+function addShimmerEffectToSlide(slide) {
+    slide.addEventListener('mouseover', addShimmer);
+}
+
+// Add mouseover event listener to existing slides
+let slides = document.querySelectorAll('.slide-theme');
+slides.forEach(addShimmerEffectToSlide);
+
+// Section-3-Gallery Slider and Lightbox feature
+document.addEventListener("DOMContentLoaded", function() {
+  class Carousel {
+    constructor(category, imageCount) {
+      this.category = category;
+      this.imageCount = imageCount;
+      this.currentImageIndex = 1;
+      this.slides = document.querySelector(`.carousel-images.${category}-images`);
+      this.intervalId = null;
+
+      // console.log(`Initializing carousel for category: ${category}`);
+      this.init();
+    }
+
+    init() {
+      this.showNextSlide();
+      this.startSlider();
+      this.addEventListeners();
+    }
+
+    showNextSlide() {
+      // console.log(`Showing next slide for category: ${this.category}, image index: ${this.currentImageIndex}`);
+      this.slides.style.backgroundImage = `url('img/gallery/${this.category}/480x300/${this.currentImageIndex}-thumb.jpg')`;
+      this.currentImageIndex = (this.currentImageIndex % this.imageCount) + 1;
+    }
+
+    showPreviousSlide() {
+      // console.log(`Showing previous slide for category: ${this.category}, image index: ${this.currentImageIndex}`);
+      this.currentImageIndex = (this.currentImageIndex - 2 + this.imageCount) % this.imageCount + 1;
+      this.slides.style.backgroundImage = `url('img/gallery/${this.category}/480x300/${this.currentImageIndex}-thumb.jpg')`;
+    }
+
+    startSlider() {
+      // console.log(`Starting slider for category: ${this.category}`);
+      this.intervalId = setInterval(() => this.showNextSlide(), 3000); // Change image every 3 seconds
+    }
+
+    stopSlider() {
+      // console.log(`Stopping slider for category: ${this.category}`);
+      clearInterval(this.intervalId);
+    }
+
+    addEventListeners() {
+      document.querySelector(`.arrow.previous[data-category="${this.category}"]`).addEventListener('click', () => {
+        this.stopSlider();
+        this.showPreviousSlide();
+        this.startSlider();
+      });
+
+      document.querySelector(`.arrow.next[data-category="${this.category}"]`).addEventListener('click', () => {
+        this.stopSlider();
+        this.showNextSlide();
+        this.startSlider();
+      });
+    }
+  }
+
+  const carousels = [
+    { category: "bouquets", imageCount: 7 },
+    { category: "weddings", imageCount: 7 },
+    { category: "arrangements", imageCount: 7 },
+    { category: "sympathy", imageCount: 7 }
+  ];
+
+  carousels.forEach(carousel => new Carousel(carousel.category, carousel.imageCount));
+});
+
+###########################################################################
+###########################################################################
+###########################################################################
+main.scss
+
+@use 'base/reset';
+
+
+@use 'abstracts/colors';
+@use 'abstracts/fonts';
+@use 'components/grid';
+@use 'pages/header';
+@use 'pages/header-nav';
+@use 'pages/navigation';
+@use 'pages/header-slide';
+@use 'pages/slideImages';
+@use 'pages/section-2';
+@use 'pages/section-3';
+@use 'pages/section-4';
+@use 'pages/text_feature';
+@use 'pages/photo_feature';
+
+@use 'pages/about';
+@use 'pages/contact';
+
+@use 'pages/footer';
+
+@use 'base/mixins';
+
+// main.scss
+
+/*Still can't style the last child inside the review container*/
+
+###########################################################################
+###########################################################################
+###########################################################################
+
+gulpfile.js
+
+// Gulp File Nov 5th 2022
+
+import gulp from 'gulp';
+import { src, dest, series, parallel } from "gulp";
+import del from "del";
+import autoPrefixer from "gulp-autoprefixer";
+import babel from "gulp-babel";
+import { create as createBrowserSync } from "browser-sync";
+const browserSync = createBrowserSync();
+import gulpCache from "gulp-cache";
+const cache = gulpCache;
+import concat from "gulp-concat";
+import cssnano from "gulp-cssnano";
+import dartSass from "gulp-dart-sass";
+import htmlmin from "gulp-htmlmin";
+import debug from 'gulp-debug';
+import notify from "gulp-notify";
+import plumber from "gulp-plumber";
+import rename from "gulp-rename";
+import sourcemaps from "gulp-sourcemaps";
+import uglify from "gulp-uglify";
+import zip from "gulp-zip";
+
+const filesPath = {
+  sass: "./src/sass/**/*.scss",
+  css: "./dist/css/**/*.css",
+  html: "./src/**/*.html",
+  js: "./src/js/**/*.js",
+  image: "./src/img/*"
+}
+
+async function sassTask(){
+  return src(filesPath.sass)
+    .pipe(plumber({errorHandler: notify.error}))
+    .pipe(sourcemaps.init())
+    .pipe(dartSass({outputStyle: 'expanded'}).on('error', dartSass.logError)) // compile SCSS to CSS first
+    .pipe(autoPrefixer()) // then apply the autoprefixer
+    .pipe(sourcemaps.write("."))
+    .pipe(plumber.stop())
+    .pipe(dest("./dist/css"));
+}
+
+async function cssTask(){
+  return src(["./dist/css/**/*.css", "!./dist/css/**/*.min.css"])
+    .pipe(plumber({errorHandler: notify.error}))
+    .pipe(cssnano())
+    .pipe(plumber.stop())
+    .pipe(rename(path => path.basename += ".min"))
+    .pipe(dest("./dist/css"));
+}
+
+async function jsTask() {
+  return src(["./src/js/alert.js", "./src/js/project.js", "./src/js/googleReviews.js"])
+    .pipe(plumber({errorHandler: notify.error}))
+    .pipe(babel({ presets: ["@babel/env"] }))
+    .pipe(concat("project.js"))
+    .pipe(uglify())
+    .pipe(rename({ suffix: ".min" }))
+    .pipe(dest("./dist/js"));
+}
+
+async function htmlTask() {
+  return src(filesPath.html)
+    .pipe(plumber({errorHandler: notify.error}))
+    .pipe(htmlmin({ collapseWhitespace: true }))
+    .pipe(plumber.stop())
+    .pipe(dest("./dist"));
+}
+
+async function copyHtmlTask() {
+  return src('dist/*.html')
+    .pipe(dest('./'));
+}
+
+// imageTssk no longer needed all images optimized off project and introuiced manually.
+
+async function build() {
+  await series(sassTask, cssTask, jsTask, htmlTask, copyHtmlTask)();
+}
+
+function watch() {
+  browserSync.init({ server: { baseDir: "dist" }, browser: "chrome" });
+  gulp.watch([filesPath.sass, filesPath.html, filesPath.js],
+    parallel(sassTask, cssTask, jsTask, htmlTask, copyHtmlTask))
+    .on("change", browserSync.reload);
+}
+
+async function clearCache() {
+  return cache.clearAll();
+}
+
+async function zipTask() {
+  return src(["./**/*", "!./node_modules/**/*"])
+    .pipe(zip("This_Is_Gulp.zip"))
+    .pipe(dest("./"));
+}
+
+async function clean() {
+  return del(["./dist/**/*", "!./dist/fonts/*"]);
+}
+
+export {
+  sassTask,
+  cssTask,
+  jsTask,
+  htmlTask,
+  copyHtmlTask,
+  watch,
+  build,
+  clearCache,
+  zipTask,
+  clean
+};
+
+export default series(parallel(sassTask, cssTask, jsTask, htmlTask), watch);
+/*I have 7 z-indexes at 100 in this file so far*/

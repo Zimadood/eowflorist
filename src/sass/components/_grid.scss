@@ -1,0 +1,26 @@
+@use '../base/mixins' as*;
+
+#home {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@include breakpoint('phone-sm') {
+  #home {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: start;
+    align-content: start;
+    height: 100vh;
+    width: 100vw;
+    /* Define all rows */
+    grid-auto-rows: minmax(min-content, auto);
+    height: 100vh;
+    width: 100%;
+    overflow: auto;
+  }
+}
