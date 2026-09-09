@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eileen's of Wendover — Header Colour Options</title>
+<style>
+  body {
+    margin: 0;
+    padding: 3rem 1.5rem;
+    background: #f2f0ec;
+    font-family: Georgia, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+  .intro {
+    max-width: 640px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #333;
+  }
+  .intro h1 {
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+  }
+  .option-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .option-label {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #666;
+  }
+  .header-mock {
+    width: 320px;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    box-sizing: border-box;
+    padding: 2rem 1rem;
+  }
+  .logo-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+  }
+  .shop-title {
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    text-align: center;
+    margin: 0;
+  }
+  .shop-sub {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0;
+    opacity: 0.85;
+  }
+
+  /* Option 1: existing mid-grey (current site) */
+  .opt-current {
+    background-color: #444444;
+    border: 1.4px solid #cdc778;
+  }
+  .opt-current .logo-circle { border: 1.5px solid #cdc778; color: #cdc778; }
+  .opt-current .shop-title, .opt-current .shop-sub { color: #cdc778; }
+
+  /* Option 2: unify with existing charcoal used in section 4 */
+  .opt-charcoal {
+    background-color: #232324;
+    border: 1.4px solid #cdc778;
+  }
+  .opt-charcoal .logo-circle { border: 1.5px solid #cdc778; color: #cdc778; }
+  .opt-charcoal .shop-title, .opt-charcoal .shop-sub { color: #cdc778; }
+
+  /* Option 3: true black, starker */
+  .opt-black {
+    background-color: #000000;
+    border: 1.4px solid #cdc778;
+  }
+  .opt-black .logo-circle { border: 1.5px solid #cdc778; color: #cdc778; }
+  .opt-black .shop-title, .opt-black .shop-sub { color: #cdc778; }
+
+  /* Option 4: light/ivory, logo colour swapped away from gold */
+  .opt-ivory {
+    background-color: #FAF9F6;
+    border: 1.4px solid #cdc778;
+  }
+  .opt-ivory .logo-circle { border: 1.5px solid #2f2f2f; color: #2f2f2f; }
+  .opt-ivory .shop-title { color: #232324; }
+  .opt-ivory .shop-sub { color: #a8975a; }
+
+</style>
+</head>
+<body>
+
+  <div class="intro">
+    <h1>Header colour options</h1>
+    <p>Same gold (#cdc778), same layout — just the background (and, where it has to, the logo colour) changed, so you can see how each actually reads before we touch any code.</p>
+  </div>
+
+  <div class="option-block">
+    <div class="option-label">1 — What you have now (mid-grey #444444)</div>
+    <div class="header-mock opt-current">
+      <div class="logo-circle">EW</div>
+      <p class="shop-title">EILEEN'S OF WENDOVER</p>
+      <p class="shop-sub">Florist</p>
+    </div>
+  </div>
+
+  <div class="option-block">
+    <div class="option-label">2 — Charcoal (#232324, matches your reviews section)</div>
+    <div class="header-mock opt-charcoal">
+      <div class="logo-circle">EW</div>
+      <p class="shop-title">EILEEN'S OF WENDOVER</p>
+      <p class="shop-sub">Florist</p>
+    </div>
+  </div>
+
+  <div class="option-block">
+    <div class="option-label">3 — True black (#000000)</div>
+    <div class="header-mock opt-black">
+      <div class="logo-circle">EW</div>
+      <p class="shop-title">EILEEN'S OF WENDOVER</p>
+      <p class="shop-sub">Florist</p>
+    </div>
+  </div>
+
+  <div class="option-block">
+    <div class="option-label">4 — Ivory, gold moved to an accent only</div>
+    <div class="header-mock opt-ivory">
+      <div class="logo-circle">EW</div>
+      <p class="shop-title">EILEEN'S OF WENDOVER</p>
+      <p class="shop-sub">Florist</p>
+    </div>
+  </div>
+
+</body>
+</html>

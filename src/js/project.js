@@ -42,96 +42,67 @@ window.addEventListener('scroll', function() {
 });
 
 // slider variables
-let current = 1,
-    playPauseBool = true,
-    interval;
+let current = 1;
+let playPauseBool = true;
+let interval = null;
+const SLIDE_INTERVAL_MS = 5000;
+
 const changeSlides = () => {
-    const slideList = document.querySelectorAll(".slide");
-    const slides = Array.from(slideList);
-
-    if (current > slides.length) {
-        current = 1;
-    } else if (current < 1) {
-        current = slides.length;
-    }
-
-    slides.forEach((slide, index) => {
-        if (index + 1 === current) {
-            slide.style.opacity = "1";
-        } else {
-            slide.style.opacity = "0";
-        }
-    });
-
-    // Add delay before the next slide change
-    if (!playPauseBool) {
-        clearInterval(interval);
-        interval = setInterval(() => {
-            current++;
-            changeSlides();
-        }, 8000); // 5 seconds delay
-    } else {
-        clearInterval(interval);
-    }
+  const slides = Array.from(document.querySelectorAll(".slide"));
+  if (current > slides.length) { current = 1; }
+  else if (current < 1) { current = slides.length; }
+  slides.forEach((slide, index) => {
+    slide.style.opacity = (index + 1 === current) ? "1" : "0";
+  });
+  // changeSlides only ever paints the slides now — no timer logic in here
 };
 
+const startAutoplay = () => {
+  clearInterval(interval);
+  interval = setInterval(() => {
+    current++;
+    changeSlides();
+  }, SLIDE_INTERVAL_MS);
+};
+
+const stopAutoplay = () => {
+  clearInterval(interval);
+  interval = null;
+};
+
+// Hides the manual arrows while autoplay is running, shows them again when paused
 const arrowVisibility = () => {
-    const arrows = document.querySelectorAll(".control");
-    Array.from(arrows).forEach(arrow => {
-        if (!playPauseBool) {
-            arrow.classList.add("arrows-visibility");
-        } else {
-            arrow.classList.remove("arrows-visibility");
-        }
-    });
+  document.querySelector('.left-arrow').classList.toggle('arrows-visibility', !playPauseBool);
+  document.querySelector('.right-arrow').classList.toggle('arrows-visibility', !playPauseBool);
 };
 
+// Swaps the play/pause button's icon to match the current state
 const changePlayPause = () => {
-    const i = document.querySelector(".play-pause i");
-    const cls = i.classList[1];
-    if (cls === "fa-play") {
-        i.classList.remove("fa-play");
-        i.classList.add("fa-pause");
-    } else {
-        i.classList.remove("fa-pause");
-        i.classList.add("fa-play");
-    }
+  const icon = document.querySelector('.play-pause i');
+  icon.classList.toggle('fa-play', playPauseBool);
+  icon.classList.toggle('fa-pause', !playPauseBool);
 };
 
 const playPause = () => {
-    playPauseBool = !playPauseBool;
-    arrowVisibility();
-    changePlayPause();
-
-    if (!playPauseBool) {
-        interval = setInterval(() => {
-            current++;
-            changeSlides();
-        }, 5000);
-    } else {
-        clearInterval(interval);
-    }
+  playPauseBool = !playPauseBool;
+  arrowVisibility();
+  changePlayPause();
+  if (!playPauseBool) { startAutoplay(); } else { stopAutoplay(); }
 };
 
 document.querySelector(".left-arrow").addEventListener("click", () => {
-    if (!playPauseBool) {
-        playPause();
-    }
-    current--;
-    changeSlides();
+  if (!playPauseBool) { playPause(); } // pauses autoplay on manual nav, same as before
+  current--;
+  changeSlides();
 });
 
 document.querySelector(".right-arrow").addEventListener("click", () => {
-    if (!playPauseBool) {
-        playPause();
-    }
-    current++;
-    changeSlides();
+  if (!playPauseBool) { playPause(); }
+  current++;
+  changeSlides();
 });
 
-document.querySelector(".play-pause").addEventListener("click", () => {
-    playPause();
-});
+document.querySelector(".play-pause").addEventListener("click", () => { playPause(); });
 
 changeSlides();
 playPause();
@@ -165,11 +136,17 @@ document.addEventListener("DOMContentLoaded", function() {
       this.category = category;
       this.imageCount = imageCount;
       this.currentImageIndex = 1;
-      this.slides = document.querySelector(`.carousel-images.${category}-images`);
+      this.container = document.querySelector(`.carousel-images.${category}-images`);
+      this.layers = this.container.querySelectorAll('.carousel-layer');
+      this.activeLayer = 0;
       this.intervalId = null;
 
       // console.log(`Initializing carousel for category: ${category}`);
       this.init();
+    }
+
+    imageUrl(index) {
+      return `url('img/gallery/${this.category}/480x300/${index}-thumb.jpg')`;
     }
 
     init() {
@@ -178,16 +155,27 @@ document.addEventListener("DOMContentLoaded", function() {
       this.addEventListeners();
     }
 
+    crossfadeTo(index) {
+      const outgoing = this.layers[this.activeLayer];
+      const nextLayerIndex = 1 - this.activeLayer;
+      const incoming = this.layers[nextLayerIndex];
+
+      incoming.style.backgroundImage = this.imageUrl(index);
+      incoming.classList.add('is-active');
+      outgoing.classList.remove('is-active');
+      this.activeLayer = nextLayerIndex;
+    }
+
     showNextSlide() {
       // console.log(`Showing next slide for category: ${this.category}, image index: ${this.currentImageIndex}`);
-      this.slides.style.backgroundImage = `url('img/gallery/${this.category}/480x300/${this.currentImageIndex}-thumb.jpg')`;
+      this.crossfadeTo(this.currentImageIndex);
       this.currentImageIndex = (this.currentImageIndex % this.imageCount) + 1;
     }
 
     showPreviousSlide() {
       // console.log(`Showing previous slide for category: ${this.category}, image index: ${this.currentImageIndex}`);
       this.currentImageIndex = (this.currentImageIndex - 2 + this.imageCount) % this.imageCount + 1;
-      this.slides.style.backgroundImage = `url('img/gallery/${this.category}/480x300/${this.currentImageIndex}-thumb.jpg')`;
+      this.crossfadeTo(this.currentImageIndex);
     }
 
     startSlider() {

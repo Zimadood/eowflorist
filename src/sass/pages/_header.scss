@@ -18,26 +18,24 @@
     
   }
 
-  .header-brand {
-    box-sizing: border-box;
-    background-color: c.$color-theme-grey-lt;
-    position: relative;
-    grid-row: 2 / 3;
-    grid-column: 1 / 5;
-    /* Adjust the height here */
-    min-height: 20rem;
-    max-height: min-content;
-    /* Add a max-height to prevent overflow */
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    align-content: center;
-    border: solid 1.4px c.$color-theme-gold;
-    outline: 0.5px solid c.$color-theme-gold;
-    outline-offset: -6px;
-    overflow: auto;
+ .header-brand {
+  box-sizing: border-box;
+  background-color: c.$color-test;
+  position: relative;
+  grid-row: 2 / 3;
+  grid-column: 1 / 5;
+  min-height: 20rem;
+  max-height: min-content;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  border: solid 1px rgba(c.$color-theme-gold, 0.75);
+  outline: 0.5px solid rgba(c.$color-theme-gold, 0.55);
+  outline-offset: -5px;
+  overflow: auto;
     /* This will add a scrollbar if the content overflows the .header-brand element */
   }
 
@@ -90,8 +88,8 @@
       font-family: f.$font-headline;
       font-size: f.$font-size-normal-plus *1.35;
       font-weight: f.$font-weight-bold;
-      color: c.$color-theme-gold;
-      letter-spacing: 4.5px;
+      color: c.$color-secondary;
+      letter-spacing: 4.35px;
 
 
     }
@@ -112,8 +110,8 @@
         font-family: f.$font-headline;
         font-weight: f.$font-weight-bold;
         font-size: f.$font-size-normal-plus *1.2;
-        color: c.$color-theme-gold;
-        letter-spacing: 4.5px;
+        color: c.$color-secondary;
+        letter-spacing: 4.35px;
       }
     }
   }

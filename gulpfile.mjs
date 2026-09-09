@@ -51,7 +51,7 @@ async function cssTask(){
 }
 
 async function jsTask() {
-  return src(["./src/js/alert.js", "./src/js/project.js", "./src/js/googleReviews.js"])
+  return src(["./src/js/project.js"])
     .pipe(plumber({errorHandler: notify.error}))
     .pipe(babel({ presets: ["@babel/env"] }))
     .pipe(concat("project.js"))
@@ -80,7 +80,7 @@ async function build() {
 }
 
 function watch() {
-  browserSync.init({ server: { baseDir: "dist" }, browser: "chrome" });
+  browserSync.init({ server: { baseDir: "dist" }, browser: "firefox" });
   gulp.watch([filesPath.sass, filesPath.html, filesPath.js],
     parallel(sassTask, cssTask, jsTask, htmlTask, copyHtmlTask))
     .on("change", browserSync.reload);

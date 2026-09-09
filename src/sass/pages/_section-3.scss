@@ -96,30 +96,31 @@
       align-items: center;
       height: 40rem;
       width: 100%;
+      overflow: hidden;
+    }
+
+    .carousel-layer {
+      position: absolute;
+      inset: 0;
       background-size: cover;
       background-position: center;
       background-blend-mode: overlay;
-      transition: background-image 1s ease-in-out; /* Smooth transition for background image */
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out;
     }
 
-    .bouquets-images {
-      background-image: url('../img/gallery/bouquets/480x300/1-thumb.jpg');
-      background-color: rgba(0, 0, 0, 0.2); /* Adjust the rgba value as needed */
+    .carousel-layer.is-active {
+      opacity: 1;
     }
 
-    .weddings-images {
-      background-image: url('../img/gallery/weddings/480x300/1-thumb.jpg');
-      background-color: rgba(0, 0, 0, 0.3); /* Adjust the rgba value as needed */
+    .bouquets-images .carousel-layer {
+      background-color: rgba(0, 0, 0, 0.2);
     }
 
-    .arrangements-images {
-      background-image: url('../img/gallery/arrangements/480x300/1-thumb.jpg');
-      background-color: rgba(0, 0, 0, 0.3); /* Adjust the rgba value as needed */
-    }
-
-    .sympathy-images {
-      background-image: url('../img/gallery/sympathy/480x300/1-thumb.jpg');
-      background-color: rgba(0, 0, 0, 0.3); /* Adjust the rgba value as needed */
+    .weddings-images .carousel-layer,
+    .arrangements-images .carousel-layer,
+    .sympathy-images .carousel-layer {
+      background-color: rgba(0, 0, 0, 0.3);
     }
 
     .carousel-text-container {
