@@ -81,8 +81,12 @@ async function build() {
 
 function watch() {
   browserSync.init({ server: { baseDir: "dist" }, browser: "firefox" });
+  // cssTask minifies whatever sassTask just wrote to ./dist/css, so it must run
+  // AFTER sassTask finishes, not alongside it — parallel() let cssTask read a
+  // half-written or stale main.css. jsTask/htmlTask/copyHtmlTask are genuinely
+  // independent of the sass/css pair, so they can still run alongside it.
   gulp.watch([filesPath.sass, filesPath.html, filesPath.js],
-    parallel(sassTask, cssTask, jsTask, htmlTask, copyHtmlTask))
+    parallel(series(sassTask, cssTask), jsTask, htmlTask, copyHtmlTask))
     .on("change", browserSync.reload);
 }
 
@@ -113,4 +117,4 @@ export {
   clean
 };
 
-export default series(parallel(sassTask, cssTask, jsTask, htmlTask), watch);
+export default series(parallel(series(sassTask, cssTask), jsTask, htmlTask), watch);

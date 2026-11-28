@@ -7,7 +7,7 @@
   .section-3-container {
     background-color: c.$color-white-linen;
     position: relative;
-    grid-row: 5 / 6;
+    grid-row: 4 / 5;
     grid-column: 1 / 5;
     display: grid;
     grid-template-columns: 1fr min-content 1fr;
@@ -140,7 +140,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      margin-top: 0;
+      margin-top: 0.75em;
       margin-left: auto;
       margin-right: auto;
       height: min-content;
@@ -176,6 +176,28 @@
       width: 90%;
     }
 
+    /* Shared by all four carousels (Bouquets/Weddings/Arrangements/Sympathy) -
+       only the href/text differs per instance, the styling is one rule. */
+    .carousel-link {
+      display: inline-block;
+      margin-top: 0.5em;
+      padding: 0.6em 1.6em;
+      border-radius: 2em;
+      background-color: c.$color-button-primary;
+      color: c.$color-button-text;
+      font-family: "Lato", serif;
+      font-size: 1.4em;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-decoration: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .carousel-link:hover,
+    .carousel-link:focus-visible {
+      opacity: 0.85;
+    }
+
     .arrow {
       position: absolute;
       top: 25%;
@@ -200,10 +222,28 @@
     }
 
     .page-dots {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 1rem;
       display: flex;
       justify-content: center;
       gap: 10px;
-      margin-top: 10px;
+      z-index: 10;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.5);
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .dot.is-active {
+      background-color: #ffffff;
     }
   }
 }

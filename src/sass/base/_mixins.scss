@@ -19,7 +19,7 @@ $breakpoints: (
 /*MOBILE FIRST*/
 @mixin breakpoint($name) {
   @if not map-has-key($breakpoints, $name) {
-    @warn "Invalid breakpoint `#{$name}`.";
+    @error "Invalid breakpoint `#{$name}`.";
   }
   @else {
     @debug "Breakpoint value: #{map-get($breakpoints, $name)}";

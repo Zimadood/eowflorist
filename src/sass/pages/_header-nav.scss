@@ -9,7 +9,7 @@
 .header-nav {
  position: relative;
  grid-column: 2 / -2;
- grid-row: 2 / 3;
+ grid-row: 1 / 2;
  display: grid;
  grid-template-columns: 1fr repeat(3, minmax(min-content, max-content)) 1fr;
  justify-content: center;

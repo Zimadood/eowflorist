@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Eileen's of Wendover Florist Website-->
+<!--https://lustrous-youtiao-bc993a.netlify.app/-->
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -17,14 +18,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <!-- git@github.com:Zimadood/eowTwo.git -->
   <!-- font-family: 'Courier Prime', monospace; -->
+  <!-- Pinned to v5.3.1 with an integrity hash: this exact file can never change under us,
+       the browser would refuse it otherwise. Only icon in use is fa-play/fa-pause (project.js),
+       which exists in this version, so the separate auto-updating Font Awesome Kit script
+       that used to sit at the bottom of this file has been removed - it wasn't needed and
+       was the one part of the two Font Awesome includes that could silently change. -->
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
     integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous" />
   <!-- font-family: 'Montserrat', sans-serif; -->
   <title>eowTwo-mbf</title>
 </head>
 <body id="home">
-  <!-- !Message Flash Row header.scss file start-->
-  <div class="section_1_header flash"></div>
   <div class="header-brand">
       <div class="brand-container">
         <div class="brand-logo">
@@ -296,7 +300,7 @@
       <div class="carousel-images bouquets-images">
         <div class="carousel-layer layer-a"></div>
         <div class="carousel-layer layer-b"></div>
-        <div class="dots">
+        <div class="page-dots">
           <div class="dot"></div>
           <div class="dot"></div>
           <div class="dot"></div>
@@ -309,6 +313,7 @@
       <div class="carousel-text-container bouquet-text">
         <h2 class="title">Bouquets</h2>
         <p><span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore doloremque possimus tempore dolores asperiores, aperiam, fuga voluptatibus sapiente velit blanditiis omnis delectus? Neque voluptates, nisi perferendis.<br>Flowers strat from £20.00</span></p>
+        <a class="carousel-link" href="#" data-category="bouquets">Explore Bouquets</a>
       </div>
       <div class="arrow next" data-category="bouquets">&#10095;</div>
     </div>
@@ -322,7 +327,7 @@
       <div class="carousel-images weddings-images">
         <div class="carousel-layer layer-a"></div>
         <div class="carousel-layer layer-b"></div>
-        <div class="dots">
+        <div class="page-dots">
           <div class="dot"></div>
           <div class="dot"></div>
           <div class="dot"></div>
@@ -335,6 +340,7 @@
       <div class="carousel-text-container weddings-text">
         <h2 class="title">Weddings</h2>
         <p><span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore doloremque possimus tempore dolores asperiores, aperiam, fuga voluptatibus sapiente velit blanditiis omnis delectus? Neque voluptates, nisi perferendis.<br>Flowers strat from £20.00</span></p>
+        <a class="carousel-link" href="#" data-category="weddings">Explore Weddings</a>
       </div>
       <div class="arrow next" data-category="weddings">&#10095;</div>
     </div>
@@ -361,6 +367,7 @@
       <div class="carousel-text-container arrangements-text">
         <h2 class="title">Arrangements</h2>
         <p><span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore doloremque possimus tempore dolores asperiores, aperiam, fuga voluptatibus sapiente velit blanditiis omnis delectus? Neque voluptates, nisi perferendis.<br>Flowers strat from £20.00</span></p>
+        <a class="carousel-link" href="#" data-category="arrangements">Explore Arrangements</a>
       </div>
       <div class="arrow next" data-category="arrangements">&#10095;</div>
     </div>
@@ -387,6 +394,7 @@
       <div class="carousel-text-container sympathy-text">
         <h2 class="title">Sympathy</h2>
         <p><span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore doloremque possimus tempore dolores asperiores, aperiam, fuga voluptatibus sapiente velit blanditiis omnis delectus? Neque voluptates, nisi perferendis.<br>Flowers strat from £20.00</span></p>
+        <a class="carousel-link" href="#" data-category="sympathy">Explore Sympathy</a>
       </div>
       <div class="arrow next" data-category="sympathy">&#10095;</div>
     </div>
@@ -411,7 +419,6 @@
 
 
   <script src="js/project.min.js"></script>
-  <script src="https://kit.fontawesome.com/ee4686a2c6.js" crossorigin="anonymous"></script>
 </body>
 
 </html>
