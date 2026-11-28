@@ -88,10 +88,15 @@
       color: c.$color-secondary;
       letter-spacing: 4.35px;
 
-      /* 17.5em-19.99em only: at 20em+ this fits the header with room to spare,
-         but the fixed-px letter-spacing (untouched by the html font-size
-         cascade in _reset.scss) crowds the inner border below 20em. */
-      @media (max-width: 19.99em) {
+      /* Up to 23em (368px) now, not just 19.99em (320px): a real Sony Xperia
+         5 II (360px CSS width) was overlapping the inner ::before border at
+         full size - that width sits between our old 320px cutoff and the
+         375px (iPhone-class) width this was tuned against, so it fell
+         through the gap untested. The fixed-px letter-spacing (untouched by
+         the html font-size cascade in _reset.scss) is what crowds the inner
+         border as width drops, so it's pulled back in together with the
+         font-size here, same as below the old cutoff. */
+      @media (max-width: 23em) {
         font-size: f.$font-size-normal-plus *1.2;
         letter-spacing: 3.2px;
       }
@@ -116,8 +121,8 @@
         color: c.$color-secondary;
         letter-spacing: 4.35px;
 
-        /* Same fixed letter-spacing issue as the h1 above, same narrow fix. */
-        @media (max-width: 19.99em) {
+        /* Same fixed letter-spacing issue as the h1 above, same widened fix. */
+        @media (max-width: 23em) {
           letter-spacing: 3.2px;
         }
       }
